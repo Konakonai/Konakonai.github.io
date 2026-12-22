@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" class="tree">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lilya</title>
+  <meta name="description" content="Lilya's homepage: a contour map of a hill that stands up into a Christmas tree.">
+  <meta property="og:title" content="Lilya">
+  <meta property="og:description" content="A contour map of a hill that stands up into a Christmas tree.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://konakonai.github.io/">
+  <link rel="canonical" href="https://konakonai.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%2312304a'/%3E%3Cg fill='none' stroke-width='2'%3E%3Cellipse cx='16' cy='25' rx='12' ry='4' stroke='%232f8a68'/%3E%3Cellipse cx='16' cy='19' rx='8.5' ry='3' stroke='%2371b797'/%3E%3Cellipse cx='16' cy='13.5' rx='5' ry='2' stroke='%23edf5f7'/%3E%3C/g%3E%3Cpath d='M16 2l1.4 3.6L21 7l-3.600 1.400L16 12l-1.400-3.600L11 7l3.600-1.400z' fill='%23ffd890'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@400..600&amp;family=Grenze:ital,wght@0,600;1,400&amp;display=swap">
+  <link rel="stylesheet" href="assets/hill.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <main>
+    <section class="sheet" id="sheet">
+      <canvas id="hill" tabindex="0" role="img" aria-label="A hill drawn as contour layers that stands up into a lit Christmas tree with a star on the summit. Left and right arrow keys turn it, Enter shakes the snow off."></canvas>
+
+      <header id="intro">
+        <h1>Lilya</h1>
+      </header>
+
+      <div class="panel" id="panel">
+        <p class="count" id="count">Merry Christmas</p>
+        <div class="controls">
+          <button type="button" id="flip">Lay it flat</button>
+          <button type="button" id="music">Play O Tannenbaum</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="assets/hill.js" defer></script>
+</body>
+</html>
