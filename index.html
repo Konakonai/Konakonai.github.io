@@ -4,9 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lilya</title>
-  <meta name="description" content="Lilya's homepage: a contour map of a hill that stands up into a Christmas tree.">
+  <meta name="description" content="A Christmas tree with a village in one of its baubles, a house in that village, and in the house a Christmas tree.">
   <meta property="og:title" content="Lilya">
-  <meta property="og:description" content="A contour map of a hill that stands up into a Christmas tree.">
+  <meta property="og:description" content="A Christmas tree with a village in one of its baubles, a house in that village, and in the house a Christmas tree.">
+  <meta property="og:image" content="https://konakonai.github.io/assets/cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://konakonai.github.io/">
   <link rel="canonical" href="https://konakonai.github.io/">
@@ -20,7 +24,7 @@
 <body>
   <main>
     <section class="sheet" id="sheet">
-      <canvas id="hill" tabindex="0" role="img" aria-label="A hill drawn as contour layers that stands up into a lit Christmas tree with a star on the summit. Left and right arrow keys turn it, Enter shakes the snow off."></canvas>
+      <canvas id="hill" tabindex="0" role="img" aria-label="A contour map stands up into a Christmas tree while a cat watches. A bauble on the tree holds a snowy village, a house in the village holds the same table, and so on without end. Up and down arrow keys travel in and out, left and right turn the view, Enter makes the cat swat the bauble."></canvas>
 
       <header id="intro">
         <h1>Lilya</h1>
@@ -35,6 +39,10 @@
       </div>
     </section>
   </main>
-  <script src="assets/hill.js" defer></script>
+  <script type="module">
+    // The endless hill needs WebGL2. Without it, the flat one still stands up.
+    const flat = () => { document.documentElement.classList.remove('deep'); const s = document.createElement('script'); s.src = 'assets/hill.js'; document.body.append(s); };
+    if (document.createElement('canvas').getContext('webgl2')) { document.documentElement.classList.add('deep'); import('./assets/loop/main.js').catch(flat); } else flat();
+  </script>
 </body>
 </html>

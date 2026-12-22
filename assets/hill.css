@@ -71,3 +71,14 @@ button:hover { background: var(--ink); color: var(--ground); }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+/* The endless version: one picture, edge to edge. Words step aside while the camera travels. */
+.deep { --ground: #05070d; --away: 0; }
+.deep #hill { touch-action: none; }
+.deep #hill.on { cursor: pointer; }
+.deep #flip { display: none; }
+.deep header, .deep .count { opacity: calc(1 - var(--away)); }
+.deep .panel button { pointer-events: auto; }
+.deep h1, .deep .count { text-shadow: 0 .02em .5em rgb(3 6 14 / .55), 0 0 .08em rgb(3 6 14 / .35); }
+.deep button { background: rgb(5 8 16 / .38); }
+.deep button:hover { background: var(--ink); }
